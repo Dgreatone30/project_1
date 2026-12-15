@@ -1,0 +1,31 @@
+def main():
+    # Step by step Pseudocode to break the project into smaller code blocks
+
+    # 1: Creating an empty list [] named tasks to store each completed task.
+    tasks = []
+
+    # 2: Starting an infinite loop (while True:)
+    # Prompting the user to enter a task (or type done to finish), trim outer spaces.
+    # If the cleaned exit command equals "done", then stop the loop with (break).
+    # If the original trimmed input is not empty, append it to tasks list.
+    while True:
+        raw_task = input("Add a task (or type 'done' to finish): ").strip()
+
+        if raw_task.lower() == "done":
+            break
+        if raw_task:
+            tasks.append(raw_task)
+
+    # 3 & 4: Print summary header with total count (len(tasks)), then loop with index i
+    # from 0 to len(tasks) - 1 and print each item numbered starting at 1 (i + 1).
+    print(f"\nCompleted Tasks ({len(tasks)}):")
+    for i in range(len(tasks)):
+        print(f"{i + 1}. {tasks[i]}")
+
+
+if __name__ == "__main__":
+    main()
+
+
+
+
